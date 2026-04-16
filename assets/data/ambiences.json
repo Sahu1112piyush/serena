@@ -1,0 +1,62 @@
+[
+  {
+    "id": "1",
+    "title": "Forest Focus",
+    "description": "Deep immersion in a lush pine forest with soft bird songs.",
+    "imagePath": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=1000",
+    "audioPath": "assets/audio/syouki_takahashi-midnight-forest-184304.mp3",
+    "tag": "Focus",
+    "durationSeconds": 300,
+    "recipeChips": ["Birdsong", "Wind", "Pine"]
+  },
+  {
+    "id": "2",
+    "title": "Ocean Reset",
+    "description": "Rhythmic waves on a pebble beach to clear your mind.",
+    "imagePath": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1000",
+    "audioPath": "assets/audio/desifreemusic-ocean-wave-loops-377890.mp3",
+    "tag": "Calm",
+    "durationSeconds": 600,
+    "recipeChips": ["Waves", "Gull", "Mist"]
+  },
+  {
+    "id": "3",
+    "title": "Midnight Rain",
+    "description": "Soft rain against a window pane, perfect for deep rest.",
+    "imagePath": "https://images.unsplash.com/photo-1515694346937-94d85e41e6f0?q=80&w=1000",
+    "audioPath": "assets/audio/lorenzobuczek-sleepy-rain-116521.mp3",
+    "tag": "Sleep",
+    "durationSeconds": 900,
+    "recipeChips": ["Patter", "Thunder", "Cosy"]
+  },
+  {
+    "id": "4",
+    "title": "Zen Garden",
+    "description": "Minimalist soundscape with bamboo water features.",
+    "imagePath": "https://images.unsplash.com/photo-1495001258031-d1b407bc1776?q=80&w=1000",
+    "audioPath": "assets/audio/leberch-meditation-513747.mp3",
+    "tag": "Reset",
+    "durationSeconds": 420,
+    "recipeChips": ["Water", "Stone", "Silence"]
+  },
+  {
+    "id": "5",
+    "title": "Cosmic Drift",
+    "description": "Ethereal pads and low-frequency pulses for deep focus.",
+    "imagePath": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?q=80&w=1000",
+    "audioPath": "assets/audio/leberch-space-ambient-509783.mp3",
+    "tag": "Focus",
+    "durationSeconds": 1200,
+    "recipeChips": ["Drones", "Stars", "Space"]
+  },
+  {
+    "id": "6",
+    "title": "Morning Dew",
+    "description": "The crisp sound of a waking world at dawn.",
+    "imagePath": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?q=80&w=1000",
+    "audioPath": "assets/audio/andriig-good-morning-music-morning-497351.mp3",
+    "tag": "Calm",
+    "durationSeconds": 300,
+    "recipeChips": ["Grass", "Breeze", "Light"]
+  }
+]
